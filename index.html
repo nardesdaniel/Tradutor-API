@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Projeto Tradutor</title>
+</head>
+
+<body>
+    <div class="big-box">
+
+        <textarea class="input-text"></textarea>
+
+        <div class="control">
+            <select class="idioma">
+                <option>Inglês</option>
+                <option>Alemão</option>
+                <option>Japonês</option>
+            </select>
+
+            <button onclick="traduzir()">
+                <img src="img/traduzir.svg">
+            </button>
+            
+            <button onclick="audio()">
+                <img src="img/microfone.svg">
+            </button>
+
+        </div>
+        
+        <div class="result">
+            <h3 class="title-traducao"></h3>
+            <p class="traducao"></p>
+        </div>
+    </div>
+
+</body>
+<script src="scripts.js"></script>
+
+
+</html>
